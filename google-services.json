@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "125888366428",
+    "project_id": "listenscape-de4af",
+    "storage_bucket": "listenscape-de4af.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:125888366428:android:43e19578574cf12b592399",
+        "android_client_info": {
+          "package_name": "com.example.listenscape"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "125888366428-lrs8hf4rf67emruh5u89gn0e0mluhtvl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZUAb5w7_5UsNdJk5X8XsiI6CToB-SwEc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "125888366428-lrs8hf4rf67emruh5u89gn0e0mluhtvl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
